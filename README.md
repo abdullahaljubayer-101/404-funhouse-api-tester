@@ -9,7 +9,7 @@ A lightweight **API testing tool that runs right in your browser**. Send a reque
 
 I built it for those moments when I just want to poke an endpoint quickly and opening a full API client feels like too much.
 
-🌐 **Try it:** [abdullahaljubayer-101.github.io/404-funhouse](https://abdullahaljubayer-101.github.io/404-funhouse/)
+🌐 **Try it:** [abdullahaljubayer-101.github.io/404-funhouse-api-tester](https://abdullahaljubayer-101.github.io/404-funhouse-api-tester/)
 
 ---
 
@@ -28,7 +28,7 @@ I built it for those moments when I just want to poke an endpoint quickly and op
 
 ## 🚀 How to use
 
-1. Open the [live site](https://abdullahaljubayer-101.github.io/404-funhouse/).
+1. Open the [live site](https://abdullahaljubayer-101.github.io/404-funhouse-api-tester/).
 2. Pick a method and paste your API URL.
 3. Add headers and a JSON body if you need them.
 4. Hit **Send** and check the response in the middle panel.
@@ -41,8 +41,8 @@ I built it for those moments when I just want to poke an endpoint quickly and op
 It's just static files, so there's nothing to install:
 
 ```bash
-git clone https://github.com/abdullahaljubayer-101/404-funhouse.git
-cd 404-funhouse
+git clone https://github.com/abdullahaljubayer-101/404-funhouse-api-tester.git
+cd 404-funhouse-api-tester
 open index.html   # or double-click it
 ```
 
