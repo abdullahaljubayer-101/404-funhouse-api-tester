@@ -1,62 +1,59 @@
 # 🎪 404 Funhouse
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-222?style=flat-square&logo=github)
+A small tool to test an API right in your browser. Send a request, read the answer and check that it is what you expected. Nothing to install, no account.
 
-A lightweight **API testing tool that runs right in your browser**. Send a request, look at the response and run a few quick checks, all without installing anything or creating an account. 🧪
+**🔗 Try it: https://abdullahaljubayer-101.github.io/404-funhouse-api-tester/**
 
-I built it for those moments when I just want to poke an endpoint quickly and opening a full API client feels like too much.
+![404 Funhouse](screenshots/home.png)
 
-🌐 **Try it:** [abdullahaljubayer-101.github.io/404-funhouse-api-tester](https://abdullahaljubayer-101.github.io/404-funhouse-api-tester/)
+> New to this? An API is how apps talk to each other. An app sends a request like "give me the list of users" and gets data back. This tool lets you send such a request by hand. Click **A list of users** on the page to see one.
 
----
+## ✨ What it can do
 
-## ✨ Features
+- 📮 **Send requests** with GET, POST, PUT, PATCH, DELETE and HEAD
+- 🧾 **Add headers**, a token and a JSON body. It tells you when the JSON has a mistake
+- 🎨 **Read the answer** in color, with the status code, time and size
+- ✅ **Check the answer**: the status code, how many items a list has, or the exact JSON. If the JSON is different, it says where
+- 🕘 **Open past requests again**. They are saved only in your own browser, and tokens, header values and passwords are left out
+- 🎟️ **Four samples** to start with, one of them a real 404
 
-- 🔀 **HTTP methods**: `GET`, `POST`, `PUT` and `DELETE`
-- 🧾 **Custom headers**: add as many as you need, including `Authorization` tokens
-- 📦 **JSON body** editor for `POST` and `PUT` requests
-- 🎨 **Color-coded JSON viewer** that scrolls nicely, even for very long responses
-- ⏱️ **Status code and response time** shown for every request
-- ✅ **Quick tests**:
-  - Check the HTTP status code
-  - Check if the response matches an expected JSON
-  - Check the size of a top-level array
-- 🧩 Clean **three-panel layout**: request → response → tests
+<img src="screenshots/phone.png" alt="404 Funhouse on a phone" width="260">
 
-## 🚀 How to use
+## ⚠️ Good to know
 
-1. Open the [live site](https://abdullahaljubayer-101.github.io/404-funhouse-api-tester/).
-2. Pick a method and paste your API URL.
-3. Add headers and a JSON body if you need them.
-4. Hit **Send** and check the response in the middle panel.
-5. In the right panel, tick the tests you want, fill in the expected values and click **Run Tests**.
+- Requests go straight from your browser to the API, so the API has to allow calls from other websites (this is called CORS).
+- The live page uses `https://`, and browsers block `http://` addresses there. To test an API like that, run 404 Funhouse on your own computer.
 
-> 💡 Requests are sent straight from your browser, so the API you're calling needs to allow CORS.
+## 🚀 Run it on your computer
 
-## 💻 Run it locally
+Download the project and open `index.html`. That's all.
 
-It's just static files, so there's nothing to install:
+## 📁 Where things are
 
-```bash
-git clone https://github.com/abdullahaljubayer-101/404-funhouse-api-tester.git
-cd 404-funhouse-api-tester
-open index.html   # or double-click it
-```
+| Place | What is there |
+| --- | --- |
+| `index.html` | The page |
+| `css/style.css` | The look |
+| `js/request.js` | Prepares and sends the request |
+| `js/json.js` | Colors and compares JSON |
+| `js/checks.js` | The three checks |
+| `js/history.js` | Past requests, without the secrets |
+| `js/app.js` | Connects the buttons with everything above |
 
-## 🛠️ Built with
+## 🧰 Built with
 
-- HTML, CSS and vanilla JavaScript
-- Tailwind CSS (CDN)
-- Font Awesome icons
-- Fetch API + `performance.now()` for timing
+HTML, CSS and plain JavaScript, no framework. The samples use [JSONPlaceholder](https://jsonplaceholder.typicode.com), a free practice API.
 
-## 🤝 Contributing
+## 👥 Team
 
-Got an idea or found a bug? Feel free to open an issue or a pull request. 🙌
+- **Abdullah Al Jubayer** (team leader)
+- **Tansim Zannat Ridita**
+- **Manzil Mahim**
+
+## 📄 License
+
+[MIT](LICENSE)
 
 ---
 
-Made by **Abdullah Al Jubayer** · [GitHub](https://github.com/abdullahaljubayer-101) · [Portfolio](https://abdullahaljubayer.com)
+Made by **Abdullah Al Jubayer** and team · [GitHub](https://github.com/abdullahaljubayer-101) · [Portfolio](https://abdullahaljubayer.com)
